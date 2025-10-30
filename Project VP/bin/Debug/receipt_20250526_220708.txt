@@ -1,0 +1,17 @@
+MINIMART POS SYSTEM
+=================================
+Date: 2025-05-26 22:07:07
+=================================
+Items Purchased:
+Susu Ultra 250ml - $10,000
+Indomie Goreng - $3,000
+Aqua Botol 600ml - $5,000
+Kopi ABC Sachet - $1,500
+Tissue Paseo - $12,000
+=================================
+Total Price: $31,500
+Amount Received: $100,000
+Change: $68,500
+=================================
+Thank you for shopping with us!
+Visit Again!
